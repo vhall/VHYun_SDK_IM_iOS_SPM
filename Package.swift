@@ -2,26 +2,18 @@
 import PackageDescription
 
 let package = Package(
-    name: "VHYun_SDK_IM_iOS_SPM",
+    name: "VHIM_SPM",
     platforms: [
         .iOS(.v12)
     ],
     products: [
-        .library(
-            name: "VHIM",
-            targets: [
-                "VHIM"
-            ]
-        )
-    ],
-    dependencies: [
-
+        .library(name: "VHIM_SPM",targets:["VHIM"])
     ],
     targets: [
         .binaryTarget(
             name: "VHIM",
-            url: "https://github.com/vhall/VHYun_SDK_IM_iOS_SPM/releases/download/2.4.0/VHIM.xcframework.zip",
-            checksum: "09d62b69fd289148d5f2f42f6e56af0e30872b99d044777b75b615a6df8e0169"
+            url: "https://github.com/vhall/VHYun_SDK_IM_iOS_SPM/releases/download/2.4.1/VHIM.xcframework.zip",
+            checksum: "50592a47d2f623597db95537e265854728385f08e79dd776529ce09756f76a86"
         )
     ]
 )
